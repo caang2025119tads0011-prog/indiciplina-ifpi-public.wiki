@@ -33,4 +33,9 @@ As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
 # 6. Restrições
 
 ## 6.1 Restrições de Design
-No caso devemos seguir regras básicas da instituição, como não deixar conteudos sugestios explixitos no design
+No caso devemos seguir regras básicas da instituição, como não deixar conteúdos sugestivos no design. Além disso, deve ser algo genérico e simples de se entender.
+## 6.2 Restrições de Segurança
+A segurança deve garantir que dados pessoais dos alunos e servidores sejam acessados apenas por pessoas autorizadas, em conformidade com a LGPD (Lei Geral de Proteção de Dados).Todas as ações como advertências, ocorrências, anexos e decisões devem ser registradas, com data, autor e justificativa, sem possibilidade de exclusão final, apenas arquivamento.
+## 6.3 Restrições de Metodologia (Processos e Ferramentas)
+Deve ser usados métodos de produção (Kanban ou Scrum) e documentação em GITHUB. As máquinas devem ter sistemas operacinais compatíveis com as máquinas do IFPI. Além disso, todas a funcionalidades devem ser testadas antes de serem 
+
