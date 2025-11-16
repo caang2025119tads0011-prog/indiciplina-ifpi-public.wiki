@@ -30,3 +30,7 @@ As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
 |Advetência| as advertências vão ser classificadas de acordo com os critérios da coordenação de indisciplina do campus(advertência oral, escrita e etc...)|
 |Escalonamento| as punições vão acumulando e aumentando para punições mais severas(exemplo: se o aluno já possui duas advertências orais, então, irá ser punido com suspenção.)|
 |Notificar os pais ou responsáveis| o cadastro do aluno deve ser vinculado ao email do pai ou responsável obrigatoriamente, isso para que possa notificar o responsável sempre que houver uma alteração na lista de advertências|
+# 6. Restrições
+
+## 6.1 Restrições de Design
+No caso devemos seguir regras básicas da instituição, como não deixar conteudos sugestios explixitos no design
