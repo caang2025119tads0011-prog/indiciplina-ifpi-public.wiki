@@ -15,4 +15,18 @@ Esse projeto visa ser uma descrição de como criar um sistema para resolver os 
 |Burocracia| as várias etapas da advertência poderia ser automatizado|
 # 3 Descrição da Parte Interessada e do Usuário
 Os usuários podem ser diversos, sendo eles, os alunos, pais, professores, funcionários da indisciplina. Já interessados, a diretoria de ensino poderia se interessar nessa proposta de sistema.
- 
+# 4. Visão Geral do Produto
+
+## 4.1 Perspectiva do Produto
+As perspectivas para esse produtos são de que não passem dos muros do Campus Angical, já que, esse é um projeto de pequeno porte e com objetivo simples.
+## 4.2 Resumo dos Recursos
+Recursos humanos(conforto, alimentação, água e etc.), recursos financeiros e recursos tecnológicos(linguagem de programação(python, java, c e etc), máquinas necessárias(Computadores), internet e etc.)
+# 5. Recursos do Produto(Funcionalidades)
+As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
+
+|Funcionalidade|Descrição|
+|--------------|---------|
+|Cadastrar Aluno| cadastro simples com a matrícula como chave primária.|
+|Advetência| as advertências vão ser classificadas de acordo com os critérios da coordenação de indisciplina do campus(advertência oral, escrita e etc...)|
+|Escalonamento| as punições vão acumulando e aumentando para punições mais severas(exemplo: se o aluno já possui duas advertências orais, então, irá ser punido com suspenção.)|
+|Notificar os pais ou responsáveis| o cadastro do aluno deve ser vinculado ao email do pai ou responsável obrigatoriamente, isso para que possa notificar o responsável sempre que houver uma alteração na lista de advertências|
