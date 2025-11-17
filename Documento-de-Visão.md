@@ -14,7 +14,19 @@ Esse projeto visa ser uma descrição de como criar um sistema para resolver os 
 |Advertências no SUAP| a dois problemas nessas advertências, sendo elas, os pais não tem acesso a essas advertências e não há escalonamento nessas advertências. 
 |Burocracia| as várias etapas da advertência poderia ser automatizado|
 # 3 Descrição da Parte Interessada e do Usuário
-Os usuários podem ser diversos, sendo eles, os alunos, pais, professores, funcionários da indisciplina. Já interessados, a diretoria de ensino poderia se interessar nessa proposta de sistema.
+## 3.1 Resumo das Partes Interessadas
+|interessados|Porque?|
+|------------|-------|
+|Alunos|não estão necessariamente interessados,mas seram obrigados a usar de certa forma|
+|coordenadores/professores| Isso ira facilitar o trabalhos que eles teriam para advertir um aluno|
+|Pais|Poderam acompanhar o comportamento dos filhos de perto|
+## 3.2 Resumo dos Usuários
+|Usuários|Utilidade|
+|--------|---------|
+|Alunos|não estão necessariamente interessados,mas seram obrigados a usar de certa forma|
+|coordenadores/professores| Iriam advertir os alunos infratores|
+|Pais|Para estárem atualizados do comportamento do filho|
+
 # 4. Visão Geral do Produto
 
 ## 4.1 Perspectiva do Produto
@@ -27,7 +39,7 @@ As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
 |Funcionalidade|Descrição|
 |--------------|---------|
 |Cadastrar Aluno| cadastro simples com a matrícula como chave primária.|
-|Advetência| as advertências vão ser classificadas de acordo com os critérios da coordenação de indisciplina do campus(advertência oral, escrita e etc...)|
+|Manter Advertência| as advertências vão ser classificadas de acordo com os critérios da coordenação de indisciplina do campus(advertência oral, escrita e etc... Além disso, irar ter a função de atualizer, listar e deletar(crud).|
 |Escalonamento| as punições vão acumulando e aumentando para punições mais severas(exemplo: se o aluno já possui duas advertências orais, então, irá ser punido com suspenção.)|
 |Notificar os pais ou responsáveis| o cadastro do aluno deve ser vinculado ao email do pai ou responsável obrigatoriamente, isso para que possa notificar o responsável sempre que houver uma alteração na lista de advertências|
 # 6. Casos de Uso
