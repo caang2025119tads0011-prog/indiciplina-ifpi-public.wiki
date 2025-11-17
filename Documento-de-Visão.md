@@ -30,11 +30,14 @@ As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
 |Advetência| as advertências vão ser classificadas de acordo com os critérios da coordenação de indisciplina do campus(advertência oral, escrita e etc...)|
 |Escalonamento| as punições vão acumulando e aumentando para punições mais severas(exemplo: se o aluno já possui duas advertências orais, então, irá ser punido com suspenção.)|
 |Notificar os pais ou responsáveis| o cadastro do aluno deve ser vinculado ao email do pai ou responsável obrigatoriamente, isso para que possa notificar o responsável sempre que houver uma alteração na lista de advertências|
-# 6. Restrições
+# 6. Casos de Uso
+## 6.1 Diagrama de Casos de Uso
+## 6.2 Fluxo de Casos de Uso
+# 7. Restrições
 
-## 6.1 Restrições de Design
+## 7.1 Restrições de Design
 No caso devemos seguir regras básicas da instituição, como não deixar conteúdos sugestivos no design. Além disso, deve ser algo genérico e simples de se entender.
-## 6.2 Restrições de Segurança
+## 7.2 Restrições de Segurança
 A segurança deve garantir que dados pessoais dos alunos e servidores sejam acessados apenas por pessoas autorizadas, em conformidade com a LGPD (Lei Geral de Proteção de Dados).Todas as ações como advertências, ocorrências, anexos e decisões devem ser registradas, com data, autor e justificativa, sem possibilidade de exclusão final, apenas arquivamento.
-## 6.3 Restrições de Metodologia (Processos e Ferramentas)
+## 7.3 Restrições de Metodologia (Processos e Ferramentas)
 Deve ser usados métodos de produção (Kanban ou Scrum) e documentação em GITHUB. As máquinas devem ter sistemas operacinais compatíveis com as máquinas do IFPI. Além disso, todas a funcionalidades devem ser testadas antes de serem 
