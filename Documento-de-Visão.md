@@ -45,6 +45,10 @@ As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
 # 6. Casos de Uso
 ## 6.1 Diagrama de Casos de Uso
 ## 6.2 Fluxo de Casos de Uso
+Autor:Diretor,Aluno,Pais e professor
+Fluxo normal:
+1- diretor cadastra novo aluno com nome, e-mail/número dos pais e matrícula.
+2- 
 # 7. Restrições
 
 ## 7.1 Restrições de Design
