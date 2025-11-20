@@ -39,34 +39,42 @@ As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
 
 |Funcionalidade |Descrição|
 |--------------|---------|
-|Cadastrar Aluno| cadastro simples com a matrícula como chave primária.|
+|Cadastrar Aluno| cadastro simples com a matrícula como chave primária, e-mail/número do aluno, nome e senha(que pode ser redefinida uma vez pelo aluno) feitos pelo diretor de ensino .|
 |Manter Advertência| as advertências vão ser classificadas de acordo com os critérios da coordenação de indisciplina do campus(advertência oral, escrita e etc... Além disso, irar ter a função de atualizar, listar e deletar(crud).|
 |Reincidência| as punições vão acumulando e aumentando para punições mais severas(exemplo: se o aluno já possui duas advertências escritas, então, irá ser punido com suspenção.).Assim, o sistema avisa quando deve ser aplicado a reincidência.|
 |Notificar os pais ou responsáveis| o cadastro do aluno deve ser vinculado ao e-mail do pai ou responsável obrigatoriamente, isso para que possa notificar o responsável sempre que houver uma alteração na lista de advertências.|
-|Classificação de Autoridade| O sistema ira cadastrar as autoridades com e-mail ou número, cpf e seu cargo na instituição. Logo, se for coordenador poderá apenas advertir oralmente, já o diretor da educação pode ser escrita e suspenção e o diretor geral poderá ate cancelar a matrícula.|
+|Classificação de Autoridade| O sistema ira cadastrar as autoridades com e-mail ou número, cpf e seu cargo na instituição. Logo, se for coordenador poderá apenas advertir oralmente, já o diretor de ensino pode ser escrita e suspenção e o diretor geral poderá ate cancelar a matrícula.|
 |Assinatura Por Escaneamento| os pais terão a função de poder fazer a assinatura em casa e poder escanear pela foto no sistema.|    
 # 6. Casos de Uso
 ## 6.1 Diagrama de Casos de Uso
+
+<img width="604" height="671" alt="Casos de Uso-indisciplina-ifpi drawio" src="https://github.com/user-attachments/assets/d6366294-23ab-4e49-bade-aac666f34293" />
+
+
 ## 6.2 Fluxo de Casos de Uso
 Autor: Diretor, Aluno, Pais e professor
 
 Fluxo normal:
 
-1- diretor cadastra novo aluno com nome, e-mail/número dos pais e matrícula.
+1- diretor de ensino cadastra novo aluno com nome, e-mail/número dos pais e matrícula.
 
-2- coordenadores, diretor da educação ou diretor geral colocam as advertências
+2- coordenadores, diretor de ensino ou diretor geral colocam as advertências
 
 3- pais recebem notificação por e-mail/número
 
 4- alunos e pais listam as advertências
 
+5- aluno pode mudar a senha do site depois de ter acesso, mas os pais e autoridades ainda terão acesso livre.
+
 Extensão:
 
-1- o diretor deixa umas das opções do cadastro em falta é lhe enviado uma mensagem de erro dizendo o que falta.
+1- o diretor de ensino deixa umas das opções do cadastro em falta é lhe enviado uma mensagem de erro dizendo o que falta.
 
 2- caso os pais ignorem as mensagem, isso será interpretado pelo sistema como falta de atenção dos pais e serão notificados de 3 em 3 dias para atender o chamado e mandarem a assinatura.
 
 3- se uma autoridade por uma advertência que não lhe é permitido, ele recebera uma mensagem de erro alertando sobre o limite do seu cargo.
+
+4- se o aluno não mudar a senha, vai ser mostrado uma mensagem de alerta para mudar a senha na home do site.
 # 7. Restrições
 
 ## 7.1 Restrições de Design
