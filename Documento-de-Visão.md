@@ -47,11 +47,17 @@ As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
 ## 6.2 Fluxo de Casos de Uso
 Autor:Diretor,Aluno,Pais e professor
 Fluxo normal:
+
 1- diretor cadastra novo aluno com nome, e-mail/número dos pais e matrícula.
+
 2- professor e coordenadores colocam as advertências
+
 3- pais recebem notificação por e-mail/número
+
 4- alunos e pais listam as advertências
+
 Extenção:
+
 1- o diretor deixa umas das opções em falta é lhe enviado uma mensagem de erro dizendo o que falta
 # 7. Restrições
 
