@@ -1,43 +1,43 @@
 # 1.Escopo do Projeto
-Esse projeto visa ser uma descrição de como criar um sistema para resolver os problemas da coordenação de indisciplina do Instituto Federal do Piauí Campus Angical. Esse projeto está sendo criado porque o sistema atual do IFPI não consegue ter todas as funcionalidades necessárias para que os alunos indiciplinares sejam punidos de maneira justa e eficiente.
+Esse projeto visa ser uma descrição de como criar um sistema para resolver os problemas da coordenação de indisciplina do Instituto Federal do Piauí Campus Angical. Esse projeto está sendo criado porque o sistema atual do IFPI não consegue ter todas as funcionalidades necessárias para que os alunos indisciplinares sejam punidos de maneira justa e eficiente.
 # 2.Problema
 ## 2.1 instrução do problema
-|Iten|descrição|
+|Item| descrição|
 |----|---------|
-|O problema é| falta de funcionalidades como escalonamento,notificação aos pais e entre outras|
+|O problema é| falta de funcionalidades como Verificação de reincidência, notificação aos pais e entre outras|
 |O que acontece| isso afeta no trabalho dos coordenadores que punem mal comportamento ,pois , fica mais burocrático|
-|O impacto do problema é|isso deixa um prejuízo comportamental do aluno, já que , pode deixar uma sensação de impunidade ou injustiça|
+|O impacto do problema é| Isso deixa um prejuízo comportamental do aluno, já que , pode deixar uma sensação de impunidade ou injustiça|
 |Uma solução seria| desenvolver funcionalidades para resolver esses problemas.
 ## 2.2 Problemas a serem resolvidos
-|Problema|Descrição|
+|Problema |Descrição|
 |--------|---------|
 |Advertências no SUAP| a dois problemas nessas advertências, sendo elas, os pais não tem acesso a essas advertências e não há reincidência nessas advertências.|
 |Assinatura dos pais| para dar advertência a menores de idade é necessário a assinatura dos responsáveis.| 
 |Burocracia| as várias etapas da advertência poderia ser automatizado|
 # 3 Descrição da Parte Interessada e do Usuário
 ## 3.1 Resumo das Partes Interessadas
-|interessados|Porque?|
+|interessados |Porque?|
 |------------|-------|
-|Alunos|não estão necessariamente interessados,mas seram obrigados a usar de certa forma.|
+|Alunos| Não estão necessariamente interessados, mas serão obrigados a usar de certa forma.|
 |coordenadores/diretores| Isso ira facilitar o trabalhos que eles teriam para advertir um aluno.|
-|Pais|Poderam acompanhar o comportamento dos filhos de perto.|
+|Pais| Poderão acompanhar o comportamento dos filhos de perto.|
 ## 3.2 Resumo dos Usuários
-|Usuários|Utilidade|
+|Usuários| Utilidade|
 |--------|---------|
-|Alunos|não estão necessariamente interessados,mas poderão listar suas advertências|
+|Alunos| Não estão necessariamente interessados, mas poderão listar suas advertências|
 |coordenadores/professores| Iriam advertir os alunos infratores|
-|Pais|Para estarem atualizados do comportamento do filho e poderão listar suas advertências.|
+|Pais| Para estarem atualizados do comportamento do filho e poderão listar suas advertências.|
 
 # 4. Visão Geral do Produto
 
 ## 4.1 Perspectiva do Produto
-As perspectivas para esse produtos são de que não passem dos muros do Campus Angical, já que, esse é um projeto de pequeno porte e com objetivo simples.
+Por ser um sistema genérico e sem muita especialização, ele poderá ser utilizado para todos os campus do instituto federal. 
 ## 4.2 Resumo dos Recursos
 Recursos humanos(conforto, alimentação, água e etc.), recursos financeiros e recursos tecnológicos(linguagem de programação(python, java, c e etc), máquinas necessárias(Computadores), internet e etc.)
 # 5. Recursos do Produto(Funcionalidades)
 As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
 
-|Funcionalidade|Descrição|
+|Funcionalidade |Descrição|
 |--------------|---------|
 |Cadastrar Aluno| cadastro simples com a matrícula como chave primária.|
 |Manter Advertência| as advertências vão ser classificadas de acordo com os critérios da coordenação de indisciplina do campus(advertência oral, escrita e etc... Além disso, irar ter a função de atualizar, listar e deletar(crud).|
@@ -48,7 +48,7 @@ As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
 # 6. Casos de Uso
 ## 6.1 Diagrama de Casos de Uso
 ## 6.2 Fluxo de Casos de Uso
-Autor:Diretor,Aluno,Pais e professor
+Autor: Diretor, Aluno, Pais e professor
 Fluxo normal:
 
 1- diretor cadastra novo aluno com nome, e-mail/número dos pais e matrícula.
@@ -73,4 +73,4 @@ No caso devemos seguir regras básicas da instituição, como não deixar conte�
 ## 7.2 Restrições de Segurança
 A segurança deve garantir que dados pessoais dos alunos e servidores sejam acessados apenas por pessoas autorizadas, em conformidade com a LGPD (Lei Geral de Proteção de Dados).Todas as ações como advertências, ocorrências, anexos e decisões devem ser registradas, com data, autor e justificativa, sem possibilidade de exclusão final, apenas arquivamento.
 ## 7.3 Restrições de Metodologia (Processos e Ferramentas)
-Deve ser usados métodos de produção (Kanban ou Scrum) e documentação em GITHUB. As máquinas devem ter sistemas operacinais compatíveis com as máquinas do IFPI. Além disso, todas a funcionalidades devem ser testadas antes de serem 
+Deve ser usados métodos de produção (Kanban ou Scrum) e documentação em GITHUB. As máquinas devem ter sistemas operacionais compatíveis com as máquinas do IFPI. Além disso, todas a funcionalidades devem ser testadas antes de serem 
