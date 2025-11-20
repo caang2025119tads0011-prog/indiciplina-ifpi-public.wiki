@@ -11,21 +11,22 @@ Esse projeto visa ser uma descrição de como criar um sistema para resolver os 
 ## 2.2 Problemas a serem resolvidos
 |Problema|Descrição|
 |--------|---------|
-|Advertências no SUAP| a dois problemas nessas advertências, sendo elas, os pais não tem acesso a essas advertências e não há escalonamento nessas advertências. 
+|Advertências no SUAP| a dois problemas nessas advertências, sendo elas, os pais não tem acesso a essas advertências e não há reincidência nessas advertências.|
+|Assinatura dos pais| para dar advertência a menores de idade é necessário a assinatura dos responsáveis.| 
 |Burocracia| as várias etapas da advertência poderia ser automatizado|
 # 3 Descrição da Parte Interessada e do Usuário
 ## 3.1 Resumo das Partes Interessadas
 |interessados|Porque?|
 |------------|-------|
-|Alunos|não estão necessariamente interessados,mas seram obrigados a usar de certa forma|
-|coordenadores/professores| Isso ira facilitar o trabalhos que eles teriam para advertir um aluno|
-|Pais|Poderam acompanhar o comportamento dos filhos de perto|
+|Alunos|não estão necessariamente interessados,mas seram obrigados a usar de certa forma.|
+|coordenadores/diretores| Isso ira facilitar o trabalhos que eles teriam para advertir um aluno.|
+|Pais|Poderam acompanhar o comportamento dos filhos de perto.|
 ## 3.2 Resumo dos Usuários
 |Usuários|Utilidade|
 |--------|---------|
-|Alunos|não estão necessariamente interessados,mas seram obrigados a usar de certa forma|
+|Alunos|não estão necessariamente interessados,mas poderão listar suas advertências|
 |coordenadores/professores| Iriam advertir os alunos infratores|
-|Pais|Para estárem atualizados do comportamento do filho|
+|Pais|Para estarem atualizados do comportamento do filho e poderão listar suas advertências.|
 
 # 4. Visão Geral do Produto
 
@@ -39,9 +40,11 @@ As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
 |Funcionalidade|Descrição|
 |--------------|---------|
 |Cadastrar Aluno| cadastro simples com a matrícula como chave primária.|
-|Manter Advertência| as advertências vão ser classificadas de acordo com os critérios da coordenação de indisciplina do campus(advertência oral, escrita e etc... Além disso, irar ter a função de atualizer, listar e deletar(crud).|
-|Escalonamento| as punições vão acumulando e aumentando para punições mais severas(exemplo: se o aluno já possui duas advertências orais, então, irá ser punido com suspenção.)|
-|Notificar os pais ou responsáveis| o cadastro do aluno deve ser vinculado ao email do pai ou responsável obrigatoriamente, isso para que possa notificar o responsável sempre que houver uma alteração na lista de advertências|
+|Manter Advertência| as advertências vão ser classificadas de acordo com os critérios da coordenação de indisciplina do campus(advertência oral, escrita e etc... Além disso, irar ter a função de atualizar, listar e deletar(crud).|
+|Reincidência| as punições vão acumulando e aumentando para punições mais severas(exemplo: se o aluno já possui duas advertências escritas, então, irá ser punido com suspenção.).Assim, o sistema avisa quando deve ser aplicado a reincidência.|
+|Notificar os pais ou responsáveis| o cadastro do aluno deve ser vinculado ao e-mail do pai ou responsável obrigatoriamente, isso para que possa notificar o responsável sempre que houver uma alteração na lista de advertências.|
+|Classificação de Autoridade| O sistema ira cadastrar as autoridades com e-mail ou número, cpf e seu cargo na instituição. Logo, se for coordenador poderá apenas advertir oralmente, já o diretor da educação pode ser escrita e suspenção e o diretor geral poderá ate cancelar a matrícula.|
+|Assinatura Por Escaneamento| os pais terão a função de poder fazer a assinatura em casa e poder escanear pela foto no sistema.|    
 # 6. Casos de Uso
 ## 6.1 Diagrama de Casos de Uso
 ## 6.2 Fluxo de Casos de Uso
@@ -50,15 +53,19 @@ Fluxo normal:
 
 1- diretor cadastra novo aluno com nome, e-mail/número dos pais e matrícula.
 
-2- professor e coordenadores colocam as advertências
+2- coordenadores, diretor da educação ou diretor geral colocam as advertências
 
 3- pais recebem notificação por e-mail/número
 
 4- alunos e pais listam as advertências
 
-Extenção:
+Extensão:
 
-1- o diretor deixa umas das opções em falta é lhe enviado uma mensagem de erro dizendo o que falta
+1- o diretor deixa umas das opções do cadastro em falta é lhe enviado uma mensagem de erro dizendo o que falta.
+
+2- caso os pais ignorem as mensagem, isso será interpretado pelo sistema como falta de atenção dos pais e serão notificados de 3 em 3 dias para atender o chamado e mandarem a assinatura.
+
+3- se uma autoridade por uma advertência que não lhe é permitido, ele recebera uma mensagem de erro alertando sobre o limite do seu cargo.
 # 7. Restrições
 
 ## 7.1 Restrições de Design
