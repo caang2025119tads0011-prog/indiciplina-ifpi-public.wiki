@@ -25,7 +25,7 @@ Esse projeto visa ser uma descrição de como criar um sistema para resolver os 
 |Usuários| Utilidade|
 |--------|---------|
 |Alunos| Não estão necessariamente interessados, mas poderão listar suas advertências|
-|coordenadores/professores| Iriam advertir os alunos infratores|
+|coordenadores/diretores| Iriam advertir os alunos infratores|
 |Pais| Para estarem atualizados do comportamento do filho e poderão listar suas advertências.|
 
 # 4. Visão Geral do Produto
