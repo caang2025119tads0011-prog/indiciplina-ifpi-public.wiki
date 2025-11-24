@@ -48,7 +48,8 @@ As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
 # 6. Casos de Uso
 ## 6.1 Diagrama de Casos de Uso
 
-<img width="604" height="671" alt="Casos de Uso-indisciplina-ifpi drawio" src="https://github.com/user-attachments/assets/d6366294-23ab-4e49-bade-aac666f34293" />
+<img width="604" height="671" alt="Casos de Uso-indisciplina-ifpi drawio" src="https://github.com/user-attachments/assets/41b9bbf7-d844-41b4-b3a6-c35db6f70a15" />
+
 
 
 ## 6.2 Fluxo de Casos de Uso
