@@ -44,7 +44,9 @@ As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
 |Reincidência| as punições vão acumulando e aumentando para punições mais severas(exemplo: se o aluno já possui duas advertências escritas, então, irá ser punido com suspenção.).Assim, o sistema avisa quando deve ser aplicado a reincidência.|
 |Notificar os pais ou responsáveis| o cadastro do aluno deve ser vinculado ao e-mail do pai ou responsável obrigatoriamente, isso para que possa notificar o responsável sempre que houver uma alteração na lista de advertências.|
 |Classificação de Autoridade| O sistema ira cadastrar as autoridades com e-mail ou número, cpf e seu cargo na instituição. Logo, se for coordenador poderá apenas advertir oralmente, já o diretor de ensino pode ser escrita e suspenção e o diretor geral poderá ate cancelar a matrícula.|
-|Assinatura Por Escaneamento| os pais terão a função de poder fazer a assinatura em casa e poder escanear pela foto no sistema.|    
+|Assinatura Por Escaneamento| os pais terão a função de poder fazer a assinatura em casa e poder escanear pela foto no sistema.|
+|Cadastrar professor| para cadastrar professor será necessário sua matrícula, nome, e-mail/número|
+|Solicitar Advertência| O professor poderá solicitar o tipo de advertência com descrição para a autoridade(coordenador, diretor geral e de ensino)|    
 # 6. Casos de Uso
 ## 6.1 Diagrama de Casos de Uso
 
