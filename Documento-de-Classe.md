@@ -4,7 +4,7 @@ O modelo de classes foi projetado para representar as principais entidades e seu
 # 2. Diagrama de Classes
 O diagrama abaixo oferece uma representação visual do modelo.
 
-<img width="1000" height="1000" alt="Indiciplina-ifpi-diagrama-CLASSE_4 4 drawio" src="https://github.com/user-attachments/assets/ddbc7661-c874-4883-b32b-209a9bb27840" />
+<img width="1061" height="592" alt="Indiciplina-ifpi-diagrama-CLASSE_4 4 drawio" src="https://github.com/user-attachments/assets/ddbc7661-c874-4883-b32b-209a9bb27840" />
 
 
 
