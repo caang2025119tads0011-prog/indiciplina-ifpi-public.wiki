@@ -76,22 +76,22 @@ Ator principal: Servidor
 
 Fluxo normal:
 
-O Servidor seleciona a opção "Registrar Infração".
+1. O Servidor seleciona a opção "Registrar Infração".
 
 
-O sistema solicita os dados da infração, como descrição, tipo e evidências.
+2. O sistema solicita os dados da infração, como descrição, tipo e evidências.
 
 
-O Servidor preenche os dados solicitados.
+3. O Servidor preenche os dados solicitados.
 
 
-O sistema registra a infração com status "Em análise".
+4. O sistema registra a infração com status "Em análise".
 
 
-O sistema executa o caso de uso Verificar Reincidência.
+5. O sistema executa o caso de uso Verificar Reincidência.
 
 
-O sistema armazena a infração no banco de dados.
+6. O sistema armazena a infração no banco de dados.
 
 
 Fluxos de extensão:
@@ -130,13 +130,13 @@ Ator principal: Sistema
 Fluxo normal:
 
 
-O sistema consulta o histórico de infrações do aluno.
+1. O sistema consulta o histórico de infrações do aluno.
 
 
-O sistema verifica a existência de infrações anteriores do mesmo tipo.
+2. O sistema verifica a existência de infrações anteriores do mesmo tipo.
 
 
-O sistema retorna o resultado da verificação.
+3. O sistema retorna o resultado da verificação.
 
 
 Fluxo de extensão:
@@ -160,19 +160,19 @@ Ator principal: Servidor com autoridade
 Fluxo normal:
 
 
-O Servidor seleciona uma infração registrada.
+1. O Servidor seleciona uma infração registrada.
 
 
-O sistema exibe os dados da infração.
+2. O sistema exibe os dados da infração.
 
 
-O Servidor define a penalidade.
+3. O Servidor define a penalidade.
 
 
-O sistema associa a penalidade à infração.
+4. O sistema associa a penalidade à infração.
 
 
-O sistema altera o status da infração para "Aguardando ciência".
+5. O sistema altera o status da infração para "Aguardando ciência".
 
 
 Fluxo de extensão:
@@ -200,22 +200,22 @@ Ator principal: Aluno ou Responsável
 Fluxo normal:
 
 
-O usuário acessa a opção "Visualizar Infração".
+1. O usuário acessa a opção "Visualizar Infração".
 
 
-O sistema exibe os dados da infração.
+2. O sistema exibe os dados da infração.
 
 
-O usuário seleciona a opção "Dar ciência".
+3. O usuário seleciona a opção "Dar ciência".
 
 
-O sistema executa o caso de uso Validar Assinatura Digital.
+4. O sistema executa o caso de uso Validar Assinatura Digital.
 
 
-O sistema registra a confirmação de ciência.
+5. O sistema registra a confirmação de ciência.
 
 
-O sistema atualiza o status da infração.
+6. O sistema atualiza o status da infração.
 
 
 Fluxo de extensão:
@@ -242,22 +242,22 @@ Ator principal: Servidor com autoridade
 Fluxo normal:
 
 
-O Servidor seleciona uma infração.
+1. O Servidor seleciona uma infração.
 
 
-O sistema verifica se existe penalidade associada.
+2. O sistema verifica se existe penalidade associada.
 
 
-O sistema verifica se a ciência foi confirmada.
+3. O sistema verifica se a ciência foi confirmada.
 
 
-O sistema executa o caso de uso Enviar Notificação.
+4. O sistema executa o caso de uso Enviar Notificação.
 
 
-O sistema altera o status da infração para "Concluída".
+5. O sistema altera o status da infração para "Concluída".
 
 
-O sistema arquiva a infração.
+6. O sistema arquiva a infração.
 
 
 Fluxos de extensão:
@@ -293,13 +293,13 @@ Ator principal: Sistema de Comunicação
 Fluxo normal:
 
 
-O sistema gera a mensagem de notificação.
+1.O sistema gera a mensagem de notificação.
 
 
-O sistema envia a mensagem via API de comunicação.
+2. O sistema envia a mensagem via API de comunicação.
 
 
-O sistema registra o envio.
+3. O sistema registra o envio.
 
 
 Fluxo de extensão:
@@ -326,19 +326,19 @@ Ator principal: Diretor de Ensino
 Fluxo normal:
 
 
-O Diretor seleciona a opção "Cadastrar Usuário".
+1. O Diretor seleciona a opção "Cadastrar Usuário".
 
 
-O sistema solicita os dados do usuário.
+2. O sistema solicita os dados do usuário.
 
 
-O Diretor informa os dados.
+3. O Diretor informa os dados.
 
 
-O sistema executa o caso de uso Definir tipo de Usuário.
+4. O sistema executa o caso de uso Definir tipo de Usuário.
 
 
-O sistema registra o usuário no sistema.
+5. O sistema registra o usuário no sistema.
 
 
 Fluxos de extensão:
