@@ -6,7 +6,7 @@ O diagrama abaixo oferece uma representação visual do modelo.
 
 
 
-<img width="2516" height="1512" alt="Indiciplina-ifpi-diagrama-CLASSE_4 5-drawio drawio (4)" src="https://github.com/user-attachments/assets/cca82651-ad05-49e2-977b-7da60774db4e" />
+<img width="1510" height="800" alt="Indiciplina-ifpi-diagrama-CLASSE_4 5-drawio drawio (4)" src="https://github.com/user-attachments/assets/cca82651-ad05-49e2-977b-7da60774db4e" />
 
 
 
