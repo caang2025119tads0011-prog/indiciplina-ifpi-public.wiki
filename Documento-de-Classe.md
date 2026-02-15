@@ -4,7 +4,8 @@ O modelo de classes foi projetado para representar as principais entidades e seu
 # 2. Diagrama de Classes
 O diagrama abaixo oferece uma representação visual do modelo.
 
-<img width="1061" height="592" alt="Indiciplina-ifpi-diagrama-CLASSE_4 4 drawio" src="https://github.com/user-attachments/assets/ddbc7661-c874-4883-b32b-209a9bb27840" />
+<img width="1510" height="912" alt="Indiciplina-ifpi-diagrama-CLASSE_4 5-drawio drawio (2)" src="https://github.com/user-attachments/assets/153c384b-bc99-41a5-830a-aee0d49b4ea8" />
+
 
 
 
@@ -20,10 +21,12 @@ A seguir, uma descrição detalhada de cada classe, suas responsabilidades e atr
 |Autoridade| Classe responsável por definir o poder de um servidor no momento de aplicar infração|Null|
 |Curso| Classe responsável por registrar tipos de cursos e os cursos dos alunos que cometeram infração| cursoAluno, tipoCurso|
 |Cargo| Classe responsável por registrar tipos de cargos e os cargos dos servidores| cargoAutoridade, tipoCargoNome|
-|Infração| Classe responsável por registrar as infrações|solicitaçõesFeitas, quantidadePenalidade|
-|Penalidade| Classe responsável por definir a pena do Aluno que cometeu infração|descriçãoInfração, tipo, dataFimPenalidade, dataRegistro|
+|Infração| Classe responsável por registrar as infrações|solicitaçõesFeitas, quantidadePenalidade,id_infracao,status, status_Solicitação|
+|Penalidade| Classe responsável por definir a pena do Aluno que cometeu infração|descriçãoInfração, id_penalidade, dataFimPenalidade, dataRegistro|
 |AssinaturaDigital| Classe responsável por manter os dados da Assinatura Digital| assinatura, algoritimo, dataHora, hash|
 |Evidências| Classe responsável por conter os dados das evidências| idEvidência, tipo, dataRegistro, arquivo , descrição|
+|TipoInfração| Classe com dependência em infração responsável por definir e registrar os tipos de infração| TipoInfraçãoAluno, TipoInfração|
+|Notificação| Classe responsável por notificar as infrações, atualizações de reincidência, de status e outras coisas| meioEnvio, status, tipoNotificacao, mensagem, dataEnvio, id_notificação|
 
 
 # 4. Dicionário de Dados
@@ -48,8 +51,11 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 ||tipoCargoNome| String(100)| Atributo que contém todos os tipos de cargos disponíveis. |Obrigatório|
 |Infração| solicitaçõesFeitas| String(100)| contém as solicitações de advertências feitas. | Opcional|
 ||  quantidadePenalidade| Int| contém a quantidades de infrações para alertar reincidência| Opcional|
+|| id_infração| int| identificador único da infração| Chave Primária|
+|| status| boolean| responsável por guardar o estado atual da infração| Obrigatório, Único|
+|| status_Solicitação| boolean| responsável por guardar o estado atual da solicitação| Obrigatório, Único|
 |Penalidade| descriçãoInfração| String(500)| contém a descrição escrita da infração| Obrigatório, Único|
-||tipo| String(50)| contém o tipo de penalidade(escrita, oral e etc.).| Obrigatório, Único|
+||id_pealidade| int| identificador único da penalidade| Chave Primária|
 ||dataRegistro| Date| a data de registro da infração.| Obrigatório, Único|
 ||dataFimPenalidade|Date| A data de fim da penalidade| Opcional, Único|
 |AssinaturaDigital| assinatura| String(100)| Onde está contido a assinatura| Obrigatório,Único|
@@ -61,5 +67,15 @@ Esta seção detalha os atributos de cada classe, incluindo tipo de dado, descri
 ||dataRegistro| Date| data de registro da evidência| Obrigatório, Único|
 ||arquivo| String(100)| caminho ou hash do arquivo| Obrigatório, Único|
 ||descrição| String(500)| descrição escrita da evidência| Obrigatório, Único|
+|TipoInfração| TipoInfraçãoAluno| String(50)| guarda o tipo de infração aplicada no aluno| Obrigatória|
+|| TipoInfração| String(50)| guarda os tipos de infrações registradas no sistema| Obrigatória|
+|Notificação| id_notificação| int| identificador único da notificação| Chave Primária|
+|| dataEnvio| Date| data de envio da notificação| Obrigatório, Único|
+||mensagem | String(1000)| mensagem contida na notificação| Obrigatório, Único|
+|| tipoNotificacao| String(50)| indica se foi de alertar reincidência ou infração nova| Obrigatória, Única|
+|| status| boolean| informa se a notificação foi acessada e visualizada ou não| Obrigatória, Única|
+|| meioEnvio | string(50)| define se é por email ou whatsapp| Obrigatório, Único|
+
+
 
 
