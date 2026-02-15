@@ -69,8 +69,13 @@ As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
 
 ## 6.2 Fluxo de Casos de Uso
 01 – Registrar Infração
+
+
 Ator principal: Servidor
+
+
 Fluxo normal:
+
 O Servidor seleciona a opção "Registrar Infração".
 
 
@@ -90,18 +95,41 @@ O sistema armazena a infração no banco de dados.
 
 
 Fluxos de extensão:
+
+
 E1 – Reincidência detectada
+
+
  5a. O sistema identifica que o aluno possui infração anterior do mesmo tipo.
+
+
  5b. O sistema executa o caso de uso Notificar Reincidência.
+
+
  5c. O sistema marca a infração como reincidente.
+
+
 E2 – Dados inválidos
+
+
  3a. O sistema detecta dados inválidos ou incompletos.
+
+
  3b. O sistema informa o erro ao Servidor.
+
+
  3c. O Servidor corrige os dados e retorna ao passo 3.
 
+
 02 – Verificar Reincidência
+
+
 Ator principal: Sistema
+
+
 Fluxo normal:
+
+
 O sistema consulta o histórico de infrações do aluno.
 
 
@@ -112,13 +140,26 @@ O sistema retorna o resultado da verificação.
 
 
 Fluxo de extensão:
+
+
 E1 – Histórico inexistente
+
+
  1a. O sistema não encontra infrações anteriores.
+
+
  1b. O sistema retorna que não há reincidência.
 
+
 03 – Manter Penalidade
+
+
 Ator principal: Servidor com autoridade
+
+
 Fluxo normal:
+
+
 O Servidor seleciona uma infração registrada.
 
 
@@ -135,14 +176,30 @@ O sistema altera o status da infração para "Aguardando ciência".
 
 
 Fluxo de extensão:
+
+
 E1 – Servidor sem permissão
+
+
  3a. O sistema verifica que o Servidor não possui autoridade suficiente.
+
+
  3b. O sistema bloqueia a ação.
+
+
  3c. O sistema informa que o Servidor não possui permissão.
 
+
+
 04 – Dar Ciência
+
+
 Ator principal: Aluno ou Responsável
+
+
 Fluxo normal:
+
+
 O usuário acessa a opção "Visualizar Infração".
 
 
@@ -162,14 +219,29 @@ O sistema atualiza o status da infração.
 
 
 Fluxo de extensão:
-E1 – Assinatura inválida
+
+
+E1 – Assinatura inválida 
+
+
  4a. O sistema detecta assinatura inválida.
+
+
  4b. O sistema informa erro ao usuário.
+
+
  4c. O usuário tenta novamente.
 
+
 05 – Concluir Infração
+
+
 Ator principal: Servidor com autoridade
+
+
 Fluxo normal:
+
+
 O Servidor seleciona uma infração.
 
 
@@ -189,17 +261,38 @@ O sistema arquiva a infração.
 
 
 Fluxos de extensão:
+
+
 E1 – Penalidade não definida
+
+
  2a. O sistema detecta que não há penalidade.
+
+
  2b. O sistema bloqueia a conclusão.
+
+
  2c. O sistema solicita a definição da penalidade.
+
+
 E2 – Ciência não confirmada
+
+
  3a. O sistema detecta ausência de confirmação.
+
+
  3b. O sistema bloqueia a conclusão.
 
+
 06 – Enviar Notificação
+
+
 Ator principal: Sistema de Comunicação
+
+
 Fluxo normal:
+
+
 O sistema gera a mensagem de notificação.
 
 
@@ -210,14 +303,29 @@ O sistema registra o envio.
 
 
 Fluxo de extensão:
+
+
 E1 – Falha no envio
+
+
  2a. O sistema detecta falha na comunicação.
+
+
  2b. O sistema registra o erro.
+
+
  2c. O sistema poderá tentar o reenvio posteriormente.
 
+
 07 – Cadastrar Usuário
+
+
 Ator principal: Diretor de Ensino
+
+
 Fluxo normal:
+
+
 O Diretor seleciona a opção "Cadastrar Usuário".
 
 
@@ -234,10 +342,20 @@ O sistema registra o usuário no sistema.
 
 
 Fluxos de extensão:
+
+
 E1 – Usuário é Servidor
+
+
  4a. O sistema executa o caso de uso Definir Autoridade/Cargo.
+
+
 E2 – Usuário é Aluno
+
+
  4a. O sistema executa o caso de uso Definir Curso.
+
+
 # 7. Restrições
 
 ## 7.1 Restrições de Design
