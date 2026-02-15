@@ -39,14 +39,25 @@ As funcionalidades vão ser muito baseadas nos problemas a serem resolvidos;
 
 |Funcionalidade |Descrição|
 |--------------|---------|
-|Cadastrar Aluno| cadastro simples com a matrícula como chave primária, e-mail/número do aluno, nome e senha(que pode ser redefinida uma vez pelo aluno) feitos pelo diretor de ensino .|
-|Manter Advertência| as advertências vão ser classificadas de acordo com os critérios da coordenação de indisciplina do campus(advertência oral, escrita e etc... Além disso, irar ter a função de atualizar, listar e deletar(crud).|
-|Reincidência| as punições vão acumulando e aumentando para punições mais severas(exemplo: se o aluno já possui duas advertências escritas, então, irá ser punido com suspenção.).Assim, o sistema avisa quando deve ser aplicado a reincidência.|
-|Notificar os pais ou responsáveis| o cadastro do aluno deve ser vinculado ao e-mail do pai ou responsável obrigatoriamente, isso para que possa notificar o responsável sempre que houver uma alteração na lista de advertências.|
-|Classificação de Autoridade| O sistema ira cadastrar as autoridades com e-mail ou número, cpf e seu cargo na instituição. Logo, se for coordenador poderá apenas advertir oralmente, já o diretor de ensino pode ser escrita e suspenção e o diretor geral poderá ate cancelar a matrícula.|
-|Assinatura Por Escaneamento| os pais terão a função de poder fazer a assinatura em casa e poder escanear pela foto no sistema.|
-|Cadastrar professor| para cadastrar professor será necessário sua matrícula, nome, e-mail/número|
-|Solicitar Advertência| O professor poderá solicitar o tipo de advertência com descrição para a autoridade(coordenador, diretor geral e de ensino)|    
+|Cadastrar Usuário| cadastro simples com a matrícula ( se for responsável  pode ser o do filho) como chave primária, e-mail/número do usuário, nome e senha(que pode ser redefinida uma vez pelo aluno) feitos pelo diretor de ensino .|
+|Definir tipo Usuário| o Diretor de Ensino ira selecionar que tipo de usuário será, pode ser responsável, aluno e servidores. Ele é uma inclusão obrigatória de cadastrar usuário.|
+|Definir Autoridade/Cargo| O Diretor de Ensino seleciona os cargos dos servidores que definem seu poder como autoridade. Ele é uma extensão opcional de cadastrar usuário.|
+|Definir Curso| O Diretor de Ensino seleciona os cursos dos alunos que serve como um filtro de alunos. Ele é uma extensão opcional de cadastrar usuário.|
+|Remover Usuário| remoção simples realizada pelo diretor de ensino que usa as informações de cadastro para remover .|
+|Manter Penalidade| as penalidades vão ser classificadas de acordo com os critérios da coordenação de indisciplina do campus(advertência oral, escrita e etc... Além disso, irar ter a função de atualizar, listar e deletar(crud).|
+|Solicitar Infração| O servidor faz uma descrição simples da infração e envia para uma autoridade que possa realizar seu pedido.|
+|Consultar Solicitações| o servidor ver o histórico de suas solicitações e verifica seus status.|
+|Registrar Infrações| o servidor pode registrar infrações com  tipos de penalidades variados que dependem de seu poder como autoridade.|
+|Verificar Reincidência| após o registro de uma infração, o numero de infrações de um aluno atualiza atualiza. Ele é inclusão de registrar infração.|
+|Alertar Reincidência| O Sistema de Comunicação notifica os alunos, servidores e responsáveis sobre a reincidência. Ele é inclusão de Verificar Reincidência.|
+|Concluir infração| inclusão de registrar infração, atualiza o status de infração para concluído.|
+|Enviar notificação| O Sistema de Comunicação notifica alunos e responsáveis de que o aluno foi advertido. Inclusão de concluir infração.| 
+|Atender Solicitação| O servidor com mais poder atende a solicitação podendo negar ou atender.|  
+|Atualizar status Solicitação| Atualiza automaticamente o status para atendido ou negado . Inclusão de atender solicitação.| 
+|Consultar Histórico Penalidade| Todos podem ver o histórico do Aluno caso o responsável seja registrado como responsável do aluno em específico.|
+|Dar ciência| o responsável da ciência com assinatura.|
+|Vizualizar Infração| uma forma de pré-ciência que o aluno e responsável podem fazer apenas por acessar a notificação de infração.|
+|Validar Assinatura Digital| os responsáveis e autoridades que aplicaram a infração devem fazer a assinatura digital para dar total ciência. Inclusão em concluir infração e em Dar ciência. |  
 # 6. Casos de Uso
 ## 6.1 Diagrama de Casos de Uso
 
